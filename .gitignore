@@ -1,0 +1,7 @@
+.env
+.venv
+.uv.lock
+.GOALS.md
+.idea/
+__pycache__/
+*.pyc
