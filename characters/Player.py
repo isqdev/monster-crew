@@ -31,8 +31,9 @@ class Player(Character):
         self.color = color
         self.on_ground = False
         self.sprite_scale = Player.SPRITE_SCALE
-        self.max_health = 5
+        self.max_health = 6
         self.health = self.max_health
+        self.invincible = False
         self.damage_cooldown = 0.5
         self.damage_timer = 0.0
         self.health_display_timer = 0.0
@@ -42,9 +43,9 @@ class Player(Character):
         self.jump_was_pressed = False
         self.knockback_strength = 800
         self.knockback_up = 420
-        self.footstep_sound = _load_sound(Audio.FOOTSTEP, 0.3)
-        self.jump_sound = _load_sound(Audio.JUMP_2, 0.35)
-        self.damage_sound = _load_sound(Audio.DAMAGE, 0.45)
+        self.footstep_sound = _load_sound(Audio.FOOTSTEP, 0.55)
+        self.jump_sound = _load_sound(Audio.JUMP_2, 0.65)
+        self.damage_sound = _load_sound(Audio.DAMAGE, 0.75)
         self.footstep_interval = 0.28
         self.footstep_timer = 0.0
         self.was_walking_on_ground = False
@@ -115,13 +116,11 @@ class Player(Character):
                 self.used_double_jump = True
         self.jump_was_pressed = jump_pressed
 
-        if keys[pygame.K_s] and not self.on_ground:
-            self.velocity.y += self.gravity * 0.5
-
     def take_damage(self, amount=1, knockback=None, knockback_distance=None, knockback_duration=0.25, knockback_up_distance=None):
         if self.damage_timer > 0:
             return
-        self.health = max(0, self.health - amount)
+        if not self.invincible:
+            self.health = max(0, self.health - amount)
         self.damage_timer = self.damage_cooldown
         self.health_display_timer = 1.0
         if self.damage_sound is not None:

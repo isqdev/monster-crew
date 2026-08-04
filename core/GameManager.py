@@ -1,3 +1,5 @@
+import random
+
 import pygame
 
 from constants.paths import Audio
@@ -29,9 +31,11 @@ class GameManager:
         self.delta_time = 0
 
         self.soundtrack_queue = Audio.soundtrack_files()
+        self.soundtrack_random = random.SystemRandom()
+        self.soundtrack_random.shuffle(self.soundtrack_queue)
         self.current_track_index = 0
         pygame.mixer.music.set_endevent(GameManager.MUSIC_END_EVENT)
-        pygame.mixer.music.set_volume(0.0)
+        pygame.mixer.music.set_volume(0.38)
         self.play_current_track()
 
         self.active_scene = GameWorld(
@@ -54,7 +58,17 @@ class GameManager:
     def play_next_track(self):
         if not self.soundtrack_queue:
             return
-        self.current_track_index = (self.current_track_index + 1) % len(self.soundtrack_queue)
+        if self.current_track_index + 1 < len(self.soundtrack_queue):
+            self.current_track_index += 1
+        else:
+            previous_track = self.soundtrack_queue[-1]
+            self.soundtrack_random.shuffle(self.soundtrack_queue)
+            if len(self.soundtrack_queue) > 1 and self.soundtrack_queue[0] == previous_track:
+                self.soundtrack_queue[0], self.soundtrack_queue[1] = (
+                    self.soundtrack_queue[1],
+                    self.soundtrack_queue[0],
+                )
+            self.current_track_index = 0
         self.play_current_track()
 
     def get_current_track_name(self):

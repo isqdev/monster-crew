@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="144" height="15" tilewidth="48" tileheight="48" infinite="0" nextlayerid="3" nextobjectid="10">
+ <properties>
+  <property name="grid_cell_width" type="int" value="192"/>
+  <property name="grid_cell_height" type="int" value="96"/>
+  <property name="grid_origin_y" type="int" value="48"/>
+  <property name="sections" value="T01-T03"/>
+ </properties>
+ <tileset firstgid="1" name="Terrain" tilewidth="48" tileheight="48" tilecount="21" columns="7">
+  <image source="_assets/Terrain/Terrain.png" width="352" height="176"/>
+  <tile id="2">
+   <properties>
+    <property name="solid" type="bool" value="true"/>
+   </properties>
+  </tile>
+ </tileset>
+ <layer id="1" name="Terrain" width="144" height="15">
+  <properties>
+   <property name="collision" value="solid"/>
+   <property name="tile_source" value="Terrain: tile 2 (grass)"/>
+  </properties>
+  <data encoding="base64" compression="zlib">
+eJztl0EKACEMxAr7/z/7BPGgnXQT6NVJd0TYKpF7fJtJPz89f3ofNF9a/inT+xAR6WLa+0ffh+ZP852+D92ftl+aj7D6SvOh4/9ilu8u/9SH3m93HzRf78/bfP1nn387X/9ev79N+vexz+xJ76PC7s8CHSkHIQ==
+  </data>
+ </layer>
+ <objectgroup id="2" name="Gameplay">
+  <object id="1" name="PlayerSpawn" type="Player" x="288" y="624">
+   <point/>
+  </object>
+  <object id="2" name="Spikes_T01" type="Spikes" x="1056" y="624" width="192" height="96"/>
+  <object id="3" name="Chicken_T01" type="Chicken" x="1632" y="624">
+   <point/>
+  </object>
+  <object id="4" name="Trampoline_T02" type="Trampoline" x="3168" y="624">
+   <point/>
+  </object>
+  <object id="5" name="Saw_T02" type="Saw" x="3936" y="624">
+   <point/>
+  </object>
+  <object id="6" name="Slime_T03" type="Slime" x="6048" y="624">
+   <point/>
+  </object>
+  <object id="7" name="Hole_T02" type="Hole" x="3264" y="624" width="192" height="96"/>
+  <object id="8" name="Hole_T03" type="Hole" x="5184" y="624" width="384" height="96"/>
+ </objectgroup>
+</map>

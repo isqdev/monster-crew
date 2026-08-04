@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="461" height="15" tilewidth="48" tileheight="48" infinite="0" nextlayerid="10" nextobjectid="152">
+ <properties>
+  <property name="ground_y" type="int" value="672"/>
+  <property name="purpose" value="Continuous level sections specified by the supplied sketches and written instructions"/>
+ </properties>
+ <tileset firstgid="1" name="TerrainBlocks" tilewidth="64" tileheight="64" tilecount="8" columns="0">
+  <tile id="0"><image source="generated/terrain_tiles/grass.png" width="48" height="48"/></tile>
+  <tile id="1"><image source="generated/terrain_tiles/orange_grass.png" width="48" height="48"/></tile>
+  <tile id="2"><image source="generated/terrain_tiles/pink_grass.png" width="48" height="48"/></tile>
+  <tile id="3"><image source="generated/terrain_tiles/wood.png" width="48" height="48"/></tile>
+  <tile id="4"><image source="generated/terrain_tiles/bambu.png" width="48" height="48"/></tile>
+  <tile id="5"><image source="generated/terrain_tiles/stone.png" width="48" height="48"/></tile>
+  <tile id="6"><image source="generated/terrain_tiles/brick.png" width="48" height="48"/></tile>
+  <tile id="7"><image source="generated/terrain_tiles/spike_orange.png" width="64" height="64"/></tile>
+ </tileset>
+ <tileset firstgid="9" name="Actors" tilewidth="88" tileheight="88" tilecount="8" columns="0">
+  <tile id="0"><image source="generated/map_sprites/player.png" width="64" height="64"/></tile>
+  <tile id="1"><image source="generated/map_sprites/chicken.png" width="64" height="68"/></tile>
+  <tile id="2"><image source="generated/map_sprites/angry_pig.png" width="72" height="60"/></tile>
+  <tile id="3"><image source="generated/map_sprites/bunny.png" width="68" height="88"/></tile>
+  <tile id="4"><image source="generated/map_sprites/ghost.png" width="88" height="60"/></tile>
+  <tile id="5"><image source="generated/map_sprites/slime.png" width="88" height="60"/></tile>
+  <tile id="6"><image source="generated/map_sprites/radish.png" width="60" height="76"/></tile>
+  <tile id="7"><image source="generated/map_sprites/duck.png" width="72" height="72"/></tile>
+ </tileset>
+ <tileset firstgid="17" name="Traps" tilewidth="76" tileheight="76" tilecount="6" columns="0">
+  <tile id="0"><image source="generated/map_sprites/spikes.png" width="32" height="32"/></tile>
+  <tile id="1"><image source="generated/map_sprites/saw.png" width="76" height="76"/></tile>
+  <tile id="2"><image source="generated/map_sprites/pendulum_saw.png" width="76" height="76"/></tile>
+  <tile id="3"><image source="generated/map_sprites/fan.png" width="48" height="16"/></tile>
+  <tile id="4"><image source="generated/map_sprites/trampoline.png" width="56" height="56"/></tile>
+  <tile id="5"><image source="generated/map_sprites/falling_platform.png" width="64" height="20"/></tile>
+ </tileset>
+ <tileset firstgid="23" name="Finish Flag" tilewidth="64" tileheight="64" tilecount="10" columns="10">
+  <image source="_assets/Items/Checkpoints/Checkpoint/Checkpoint (Flag Idle)(64x64).png" width="640" height="64"/>
+ </tileset>
+ <tileset firstgid="33" name="Bee" tilewidth="36" tileheight="34" tilecount="6" columns="6">
+  <image source="_assets/Enemies/Bee/Idle (36x34).png" width="216" height="34"/>
+ </tileset>
+ <tileset firstgid="39" name="Plant" tilewidth="44" tileheight="42" tilecount="11" columns="11">
+  <image source="_assets/Enemies/Plant/Idle (44x42).png" width="484" height="42"/>
+ </tileset>
+ <tileset firstgid="50" name="Trunk" tilewidth="64" tileheight="32" tilecount="18" columns="18">
+  <image source="_assets/Enemies/Trunk/Idle (64x32).png" width="1152" height="32"/>
+ </tileset>
+ <tileset firstgid="68" name="Chameleon" tilewidth="84" tileheight="38" tilecount="13" columns="13">
+  <image source="_assets/Enemies/Chameleon/Idle (84x38).png" width="1092" height="38"/>
+ </tileset>
+ <tileset firstgid="81" name="Rino" tilewidth="52" tileheight="34" tilecount="11" columns="11">
+  <image source="_assets/Enemies/Rino/Idle (52x34).png" width="572" height="34"/>
+ </tileset>
+ <tileset firstgid="92" name="Bat" tilewidth="46" tileheight="30" tilecount="12" columns="12">
+  <image source="_assets/Enemies/Bat/Idle (46x30).png" width="552" height="30"/>
+ </tileset>
+ <tileset firstgid="104" name="End Trophy" tilewidth="64" tileheight="64" tilecount="1" columns="0">
+  <tile id="0"><image source="_assets/Items/Checkpoints/End/End (Idle).png" width="64" height="64"/></tile>
+ </tileset>
+ <tileset firstgid="105" name="Orange" tilewidth="32" tileheight="32" tilecount="17" columns="17">
+  <image source="_assets/Items/Fruits/Orange.png" width="544" height="32"/>
+ </tileset>
+ <imagelayer id="1" name="Background Brown" repeatx="1">
+  <image source="generated/map_sprites/brown_background.png" width="1920" height="720"/>
+ </imagelayer>
+ <layer id="2" name="Terrain Grass Biomes" width="461" height="15">
+  <properties><property name="collision" value="solid"/></properties>
+  <data encoding="base64" compression="zlib">
+eJzt3FEPQCAUBtCM//+bvbB5MapVN87Z7lNm9TEakRIAAAAAAAAAV8vLIj8z2QEAwBzWwgIAAMYxhwcAevIMEWAs118AgH8zBwQAAICYfGMPwJfl/ltm1H2wth+520UZd43tqFbtEc/Hs0rXQtas2blr69mHJ61zifZOq+d4S/OIsr9Zjml6oWUGOxefAyU=
+  </data>
+ </layer>
+ <objectgroup id="3" name="Blocks Catalogue">
+  <properties><property name="purpose" value="Terrain is painted in the Terrain Green Grass layer."/></properties>
+ </objectgroup>
+ <objectgroup id="4" name="Player Spawn">
+  <object id="1" name="PlayerSpawn" type="Player" gid="9" x="96" y="672">
+   <properties><property name="spawn" type="bool" value="true"/></properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="Enemies">
+  <object id="2" name="Chicken_BeforeSaw" type="Chicken" gid="10" x="648" y="672"/>
+  <object id="3" name="AngryPig_UpperPatrol" type="AngryPig" gid="11" x="1680" y="192">
+   <properties><property name="patrol_left" type="int" value="1488"/><property name="patrol_right" type="int" value="1872"/></properties>
+  </object>
+  <object id="4" name="Ghost_FinalPlatform" type="Ghost" gid="13" x="3432" y="576"/>
+  <object id="34" name="Slime_UpperPatrol" type="Slime" gid="14" x="5424" y="192">
+   <properties><property name="patrol_left" type="int" value="5184"/><property name="patrol_right" type="int" value="5664"/></properties>
+  </object>
+  <object id="38" name="Duck_WoodPlatform" type="Duck" gid="16" x="6144" y="672"/>
+  <object id="42" name="Bunny_WoodPlatform" type="Bunny" gid="12" x="6528" y="672"/>
+  <object id="49" name="Radish_FinalPlatform_01" type="Radish" gid="15" x="8112" y="672"/>
+  <object id="50" name="Radish_FinalPlatform_02" type="Radish" gid="15" x="8352" y="672"/>
+  <object id="52" name="Bee_Phase2_01" type="Bee" gid="33" x="9360" y="500"/>
+  <object id="53" name="Plant_Phase2_01" type="Plant" gid="39" x="9696" y="672"/>
+  <object id="54" name="Bat_Phase2_01" type="Bat" gid="92" x="10560" y="260"/>
+  <object id="55" name="Rino_Phase2_01" type="Rino" gid="81" x="11712" y="336">
+   <properties><property name="patrol_left" type="int" value="11520"/><property name="patrol_right" type="int" value="12048"/></properties>
+  </object>
+  <object id="56" name="Bee_Phase2_02" type="Bee" gid="33" x="12720" y="500"/>
+  <object id="57" name="Trunk_Phase2_01" type="Trunk" gid="50" x="13104" y="672">
+   <properties><property name="patrol_left" type="int" value="12144"/><property name="patrol_right" type="int" value="13344"/></properties>
+  </object>
+  <object id="58" name="Bat_Phase2_02" type="Bat" gid="92" x="14224" y="180"/>
+  <object id="59" name="Chameleon_Phase2_01" type="Chameleon" gid="68" x="15408" y="672">
+   <properties><property name="patrol_left" type="int" value="15024"/><property name="patrol_right" type="int" value="15552"/></properties>
+  </object>
+  <object id="60" name="Plant_Phase2_02" type="Plant" gid="39" x="15792" y="384"/>
+  <object id="61" name="Trunk_Phase2_02" type="Trunk" gid="50" x="16416" y="672">
+   <properties><property name="patrol_left" type="int" value="16128"/><property name="patrol_right" type="int" value="16608"/></properties>
+  </object>
+  <object id="62" name="Rino_Phase2_02" type="Rino" gid="81" x="17328" y="672">
+   <properties><property name="patrol_left" type="int" value="16992"/><property name="patrol_right" type="int" value="17568"/></properties>
+  </object>
+  <object id="63" name="Chameleon_Phase2_02" type="Chameleon" gid="68" x="18432" y="672">
+   <properties><property name="patrol_left" type="int" value="17952"/><property name="patrol_right" type="int" value="18960"/></properties>
+  </object>
+  <object id="64" name="Bat_Phase2_03" type="Bat" gid="92" x="19392" y="180"/>
+  <object id="65" name="Plant_Phase2_03" type="Plant" gid="39" x="19824" y="240"/>
+  <object id="66" name="Bee_Phase2_03" type="Bee" gid="33" x="20064" y="90"/>
+  <object id="67" name="Rino_Phase2_03" type="Rino" gid="81" x="21168" y="672">
+   <properties><property name="patrol_left" type="int" value="21072"/><property name="patrol_right" type="int" value="21408"/></properties>
+  </object>
+  <object id="68" name="Trunk_Phase2_03" type="Trunk" gid="50" x="21456" y="672">
+   <properties><property name="patrol_left" type="int" value="21312"/><property name="patrol_right" type="int" value="21600"/></properties>
+  </object>
+  <object id="69" name="Chameleon_Phase2_03" type="Chameleon" gid="68" x="21744" y="672">
+   <properties><property name="patrol_left" type="int" value="21600"/><property name="patrol_right" type="int" value="21936"/></properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="Traps">
+  <object id="5" name="Saw_InsideFirstHole" type="Saw" gid="18" x="840" y="710"/>
+  <object id="6" name="Trampoline_ToUpperPlatform" type="Trampoline" gid="21" x="1272" y="624"/>
+  <object id="7" name="Pendulum_LowerPlatform" type="PendulumSaw" gid="19" x="2208" y="624">
+   <properties>
+    <property name="pivot_x" type="int" value="2208"/>
+    <property name="pivot_y" type="int" value="240"/>
+    <property name="length_blocks" type="int" value="4"/>
+    <property name="amplitude_degrees" type="int" value="20"/>
+   </properties>
+  </object>
+  <object id="8" name="Spikes_First_01" type="Spikes" gid="17" x="2424" y="720"/>
+  <object id="9" name="Spikes_First_02" type="Spikes" gid="17" x="2472" y="720"/>
+  <object id="10" name="Spikes_First_03" type="Spikes" gid="17" x="2520" y="720"/>
+  <object id="11" name="Spikes_First_04" type="Spikes" gid="17" x="2568" y="720"/>
+  <object id="12" name="Spikes_First_05" type="Spikes" gid="17" x="2616" y="720"/>
+  <object id="13" name="Spikes_First_06" type="Spikes" gid="17" x="2664" y="720"/>
+  <object id="14" name="Spikes_First_07" type="Spikes" gid="17" x="2712" y="720"/>
+  <object id="15" name="Spikes_First_08" type="Spikes" gid="17" x="2760" y="720"/>
+  <object id="16" name="Fan_CentralPlatform" type="Fan" gid="20" x="2832" y="672"/>
+  <object id="17" name="Spikes_Second_01" type="Spikes" gid="17" x="2904" y="720"/>
+  <object id="18" name="Spikes_Second_02" type="Spikes" gid="17" x="2952" y="720"/>
+  <object id="19" name="Spikes_Second_03" type="Spikes" gid="17" x="3000" y="720"/>
+  <object id="20" name="Spikes_Second_04" type="Spikes" gid="17" x="3048" y="720"/>
+  <object id="21" name="Spikes_Second_05" type="Spikes" gid="17" x="3096" y="720"/>
+  <object id="22" name="Spikes_Second_06" type="Spikes" gid="17" x="3144" y="720"/>
+  <object id="23" name="Spikes_Second_07" type="Spikes" gid="17" x="3192" y="720"/>
+  <object id="24" name="Spikes_Second_08" type="Spikes" gid="17" x="3240" y="720"/>
+  <object id="25" name="Spikes_GhostPlatform_01" type="Spikes" gid="17" x="3576" y="672"/>
+  <object id="26" name="Spikes_GhostPlatform_02" type="Spikes" gid="17" x="3624" y="672"/>
+  <object id="27" name="Spikes_GhostPlatform_03" type="Spikes" gid="17" x="3672" y="672"/>
+  <object id="30" name="FallingStair_01" type="FallingPlatform" gid="22" x="3904" y="576"/>
+  <object id="31" name="FallingStair_02" type="FallingPlatform" gid="22" x="4256" y="480"/>
+  <object id="32" name="FallingStair_03" type="FallingPlatform" gid="22" x="4608" y="384"/>
+  <object id="33" name="FallingStair_04" type="FallingPlatform" gid="22" x="4960" y="288"/>
+  <object id="35" name="Saw_Row01_01" type="Saw" gid="18" x="5856" y="720"/>
+  <object id="36" name="Saw_Row01_02" type="Saw" gid="18" x="5952" y="720"/>
+  <object id="37" name="Saw_Row01_03" type="Saw" gid="18" x="6048" y="720"/>
+  <object id="39" name="Saw_Row02_01" type="Saw" gid="18" x="6240" y="720"/>
+  <object id="40" name="Saw_Row02_02" type="Saw" gid="18" x="6336" y="720"/>
+  <object id="41" name="Saw_Row02_03" type="Saw" gid="18" x="6432" y="720"/>
+  <object id="43" name="Saw_Row03_01" type="Saw" gid="18" x="6624" y="720"/>
+  <object id="44" name="Saw_Row03_02" type="Saw" gid="18" x="6720" y="720"/>
+  <object id="45" name="Saw_Row03_03" type="Saw" gid="18" x="6816" y="720"/>
+  <object id="46" name="FallingParkour_01" type="FallingPlatform" gid="22" x="6896" y="576"/>
+  <object id="47" name="FallingParkour_02" type="FallingPlatform" gid="22" x="7248" y="480"/>
+  <object id="48" name="FallingParkour_03" type="FallingPlatform" gid="22" x="7600" y="576"/>
+  <object id="70" name="Spikes_Phase2_Start_01" type="Spikes" gid="17" x="9408" y="672"/>
+  <object id="71" name="Spikes_Phase2_Start_02" type="Spikes" gid="17" x="9456" y="672"/>
+  <object id="72" name="Spikes_Phase2_Start_03" type="Spikes" gid="17" x="9792" y="672"/>
+  <object id="73" name="Saw_Phase2_FanGap_01" type="Saw" gid="18" x="9984" y="720"/>
+  <object id="74" name="Saw_Phase2_FanGap_02" type="Saw" gid="18" x="10080" y="720"/>
+  <object id="75" name="Fan_Phase2_01" type="Fan" gid="20" x="10176" y="672"/>
+  <object id="76" name="Trampoline_Phase2_01" type="Trampoline" gid="21" x="11304" y="672"/>
+  <object id="77" name="Pendulum_Phase2" type="PendulumSaw" gid="19" x="12672" y="624">
+   <properties><property name="pivot_x" type="int" value="12672"/><property name="pivot_y" type="int" value="240"/><property name="length_blocks" type="int" value="4"/><property name="amplitude_degrees" type="int" value="25"/></properties>
+  </object>
+  <object id="78" name="Spikes_Phase2_Mid_01" type="Spikes" gid="17" x="12960" y="672"/>
+  <object id="79" name="Spikes_Phase2_Mid_02" type="Spikes" gid="17" x="13008" y="672"/>
+  <object id="80" name="Falling_Phase2_Zigzag_01" type="FallingPlatform" gid="22" x="13520" y="576"/>
+  <object id="81" name="Falling_Phase2_Zigzag_02" type="FallingPlatform" gid="22" x="13872" y="456"/>
+  <object id="82" name="Falling_Phase2_Zigzag_03" type="FallingPlatform" gid="22" x="14224" y="336"/>
+  <object id="83" name="Falling_Phase2_Zigzag_04" type="FallingPlatform" gid="22" x="14576" y="456"/>
+  <object id="84" name="Falling_Phase2_Zigzag_05" type="FallingPlatform" gid="22" x="14928" y="576"/>
+  <object id="85" name="Fan_Phase2_02" type="Fan" gid="20" x="15264" y="672"/>
+  <object id="86" name="Spikes_Phase2_Lower_01" type="Spikes" gid="17" x="15600" y="672"/>
+  <object id="87" name="Spikes_Phase2_Lower_02" type="Spikes" gid="17" x="15648" y="672"/>
+  <object id="88" name="Saw_Phase2_Row01_01" type="Saw" gid="18" x="16704" y="720"/>
+  <object id="89" name="Saw_Phase2_Row01_02" type="Saw" gid="18" x="16800" y="720"/>
+  <object id="90" name="Saw_Phase2_Row01_03" type="Saw" gid="18" x="16896" y="720"/>
+  <object id="91" name="Saw_Phase2_Row02_01" type="Saw" gid="18" x="17664" y="720"/>
+  <object id="92" name="Saw_Phase2_Row02_02" type="Saw" gid="18" x="17760" y="720"/>
+  <object id="93" name="Saw_Phase2_Row02_03" type="Saw" gid="18" x="17856" y="720"/>
+  <object id="94" name="Trampoline_Phase2_02" type="Trampoline" gid="21" x="18840" y="672"/>
+  <object id="95" name="Fan_Phase2_03" type="Fan" gid="20" x="19368" y="480"/>
+  <object id="96" name="Falling_Phase2_Descent_01" type="FallingPlatform" gid="22" x="20336" y="336"/>
+  <object id="97" name="Falling_Phase2_Descent_02" type="FallingPlatform" gid="22" x="20656" y="432"/>
+  <object id="98" name="Falling_Phase2_Descent_03" type="FallingPlatform" gid="22" x="20976" y="552"/>
+ </objectgroup>
+ <objectgroup id="7" name="Holes">
+  <object id="28" name="Hole_WithSaw" type="Hole" x="768" y="672" width="144" height="48"/>
+  <object id="29" name="Hole_UpperRoute" type="Hole" x="1296" y="672" width="720" height="48"/>
+ </objectgroup>
+ <objectgroup id="8" name="Milestones">
+  <object id="51" name="Phase2Checkpoint" type="Checkpoint" gid="23" x="8736" y="672" width="128" height="128">
+   <properties><property name="respawn_x" type="int" value="9024"/><property name="respawn_y" type="int" value="672"/></properties>
+  </object>
+  <object id="99" name="FinalTrophy" type="Finish" gid="104" x="21984" y="672" width="128" height="128"/>
+ </objectgroup>
+ <objectgroup id="9" name="Collectibles">
+  <object id="108" name="Orange_01_PigRoute" type="Orange" gid="105" x="1560" y="176" width="64" height="64"/>
+  <object id="109" name="Orange_02_PigRoute" type="Orange" gid="105" x="1704" y="176" width="64" height="64"/>
+  <object id="110" name="Orange_03_PigRoute" type="Orange" gid="105" x="1848" y="176" width="64" height="64"/>
+  <object id="111" name="Orange_04_FallingStair" type="Orange" gid="105" x="4256" y="464" width="64" height="64"/>
+  <object id="112" name="Orange_05_FallingStair" type="Orange" gid="105" x="4960" y="272" width="64" height="64"/>
+  <object id="113" name="Orange_06_SlimeRoute" type="Orange" gid="105" x="5328" y="176" width="64" height="64"/>
+  <object id="114" name="Orange_07_SlimeRoute" type="Orange" gid="105" x="5520" y="176" width="64" height="64"/>
+  <object id="115" name="Orange_08_FallingParkour" type="Orange" gid="105" x="7248" y="464" width="64" height="64"/>
+  <object id="116" name="Orange_09_RadishPlatform" type="Orange" gid="105" x="8232" y="656" width="64" height="64"/>
+  <object id="117" name="Orange_10_SpikeJump" type="Orange" gid="105" x="9432" y="608" width="64" height="64"/>
+  <object id="118" name="Orange_11_FanRoute" type="Orange" gid="105" x="10416" y="416" width="64" height="64"/>
+  <object id="119" name="Orange_12_FanRoute" type="Orange" gid="105" x="10608" y="416" width="64" height="64"/>
+  <object id="120" name="Orange_13_FanRoute" type="Orange" gid="105" x="10800" y="416" width="64" height="64"/>
+  <object id="121" name="Orange_14_RinoRoute" type="Orange" gid="105" x="11520" y="320" width="64" height="64"/>
+  <object id="122" name="Orange_15_RinoRoute" type="Orange" gid="105" x="11808" y="320" width="64" height="64"/>
+  <object id="123" name="Orange_16_RinoRoute" type="Orange" gid="105" x="12000" y="320" width="64" height="64"/>
+  <object id="124" name="Orange_17_Pendulum" type="Orange" gid="105" x="12672" y="520" width="64" height="64"/>
+  <object id="125" name="Orange_18_Zigzag" type="Orange" gid="105" x="13872" y="440" width="64" height="64"/>
+  <object id="126" name="Orange_19_Zigzag" type="Orange" gid="105" x="14224" y="320" width="64" height="64"/>
+  <object id="127" name="Orange_20_Zigzag" type="Orange" gid="105" x="14576" y="440" width="64" height="64"/>
+  <object id="128" name="Orange_21_FanPlant" type="Orange" gid="105" x="15504" y="368" width="64" height="64"/>
+  <object id="129" name="Orange_22_FanPlant" type="Orange" gid="105" x="15648" y="368" width="64" height="64"/>
+  <object id="130" name="Orange_23_FanPlant" type="Orange" gid="105" x="15984" y="368" width="64" height="64"/>
+  <object id="131" name="Orange_24_SawRino" type="Orange" gid="105" x="17088" y="608" width="64" height="64"/>
+  <object id="132" name="Orange_25_SawRino" type="Orange" gid="105" x="17520" y="608" width="64" height="64"/>
+  <object id="133" name="Orange_26_Trampoline" type="Orange" gid="105" x="19152" y="464" width="64" height="64"/>
+  <object id="134" name="Orange_27_FinalFan" type="Orange" gid="105" x="19608" y="224" width="64" height="64"/>
+  <object id="135" name="Orange_28_FinalFan" type="Orange" gid="105" x="19920" y="224" width="64" height="64"/>
+  <object id="136" name="Orange_29_FinalFan" type="Orange" gid="105" x="20112" y="224" width="64" height="64"/>
+  <object id="137" name="Orange_30_FinalDescent" type="Orange" gid="105" x="20336" y="320" width="64" height="64"/>
+  <object id="138" name="Orange_31_FinalDescent" type="Orange" gid="105" x="20656" y="416" width="64" height="64"/>
+  <object id="139" name="Orange_32_FinalDescent" type="Orange" gid="105" x="20976" y="536" width="64" height="64"/>
+  <object id="140" name="Orange_33_FirstSaw" type="Orange" gid="105" x="840" y="600" width="64" height="64"/>
+  <object id="141" name="Orange_34_TrampolineLaunch" type="Orange" gid="105" x="1200" y="560" width="64" height="64"/>
+  <object id="142" name="Orange_35_FirstPendulum" type="Orange" gid="105" x="2208" y="520" width="64" height="64"/>
+  <object id="143" name="Orange_36_FanSpikeCorridor" type="Orange" gid="105" x="2832" y="600" width="64" height="64"/>
+  <object id="144" name="Orange_37_FallingStair01" type="Orange" gid="105" x="3904" y="560" width="64" height="64"/>
+  <object id="145" name="Orange_38_FallingStair03" type="Orange" gid="105" x="4608" y="368" width="64" height="64"/>
+  <object id="146" name="Orange_39_FallingParkour01" type="Orange" gid="105" x="6896" y="560" width="64" height="64"/>
+  <object id="147" name="Orange_40_FallingParkour03" type="Orange" gid="105" x="7600" y="560" width="64" height="64"/>
+  <object id="148" name="Orange_41_SawFanGap" type="Orange" gid="105" x="10080" y="600" width="64" height="64"/>
+  <object id="149" name="Orange_42_ZigzagStart" type="Orange" gid="105" x="13520" y="560" width="64" height="64"/>
+  <object id="150" name="Orange_43_ZigzagEnd" type="Orange" gid="105" x="14928" y="560" width="64" height="64"/>
+  <object id="151" name="Orange_44_SecondSawRow" type="Orange" gid="105" x="17760" y="600" width="64" height="64"/>
+ </objectgroup>
+</map>

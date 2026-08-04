@@ -9,6 +9,8 @@ class Spikes(StaticObject):
 
     def __init__(self, position, sprite_manager=None):
         super().__init__("spikes", position, sprite_manager=sprite_manager)
+        self.collision_enabled = False
+        self.solid = False
         self.mask_collision_enabled = True
         self.contact_damage = 1
         self.contact_knockback_blocks = 2.0

@@ -22,10 +22,30 @@ class Sprites:
 
 class MenuButtons:
     NEXT = ASSETS / "Menu/Buttons/Next.png"
+    RESTART = ASSETS / "Menu/Buttons/Restart.png"
+
+
+class WorldProps:
+    BOX_1 = ASSETS / "Items/Boxes/Box1/Idle.png"
+    BOX_2 = ASSETS / "Items/Boxes/Box2/Idle.png"
+    BOX_3 = ASSETS / "Items/Boxes/Box3/Idle.png"
+    START = ASSETS / "Items/Checkpoints/Start/Start (Idle).png"
+    CHECKPOINT = ASSETS / "Items/Checkpoints/Checkpoint/Checkpoint (Flag Out) (64x64).png"
+    END = ASSETS / "Items/Checkpoints/End/End (Idle).png"
+    FINISH = ASSETS / "Items/Checkpoints/Checkpoint/Checkpoint (Flag Idle)(64x64).png"
+    HEART = ASSETS / "Hearts/heart_32x32.png"
+    TEXT_WHITE = ASSETS / "Menu/Text/Text (White) (8x10).png"
+    ORANGE = ASSETS / "Items/Fruits/Orange.png"
+    FRUIT_COLLECTED = ASSETS / "Items/Fruits/Collected.png"
+    LEVEL_NUMBERS = ASSETS / "Menu/Levels"
 
 
 class Backgrounds:
     BLUE = ASSETS / "Background/Blue.png"
+    BROWN = ASSETS / "Background/Brown.png"
+    GRAY = ASSETS / "Background/Gray.png"
+    GREEN = ASSETS / "Background/Green.png"
+    PINK = ASSETS / "Background/Pink.png"
 
 from dataclasses import dataclass
 

@@ -20,7 +20,7 @@ class TerrainCollision:
         right = left + width
         bottom = top + height
 
-        if not on_surface and bottom >= self.floor_y:
+        if self.floor_y is not None and not on_surface and bottom >= self.floor_y:
             obj.position.y -= bottom - self.floor_y
             obj.velocity.y = 0
             on_surface = True
